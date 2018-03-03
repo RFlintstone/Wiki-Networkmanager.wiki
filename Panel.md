@@ -1,1 +1,3 @@
-build in progress
+# build in progress
+
+## Common problems and how to fix them.
