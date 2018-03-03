@@ -7,6 +7,6 @@ If this didn't fix the problem, please say what your error is in the #support ch
 
 **Known adblocker(s) that cause this problem:**
 
-Ublock Origin
+[Ublock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
 
 ----------------------
