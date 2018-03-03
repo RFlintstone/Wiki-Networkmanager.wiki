@@ -4,4 +4,4 @@
 [ERROR]: Could not pass event PlayerJoinEvent to NetworkManagerBridge v1.8.2
 Full error: https://pastebin.com/juj6RcKt
 
-Fix: delete all tables that starts with: nmpermission
+Then just delete all tables that starts with: nm_permission in your database and then restart bungee. If this doesn't work then wait a couple of minutes and try again.
