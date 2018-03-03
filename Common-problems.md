@@ -1,8 +1,1 @@
-Common problems
-
-
-Web
-
-
-
-Plugin
+# All problems
