@@ -11,7 +11,7 @@ try to turn off your adblock.
 This will exclude your dashboard from blocking the traffic (what is needed to show your stats).
 If you did this, just reload the page and you are good to go.
 
-If this didn't fix the problem, please say what your error is in the #support channel of the networkmanager plugin on the discord server. Press F12 and go to the tab Concole to get the error
+If this didn't fix the problem, please say what your error is (Press F12 and go to the tab Concole) in the #support channel of discord server.
 
 _**Known adblocker(s) that cause this problem:**_
 
