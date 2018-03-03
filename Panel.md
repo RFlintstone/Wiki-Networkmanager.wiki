@@ -6,6 +6,7 @@ If your analytics page wont load properly (wont show the statistics) just try to
 If this didn't fix the problem, please say what your error is in the #support channel. If this is a browser problem you should see the error if you press F12 > Concole. This will allow us to solve your problem quicker.
 
 **Known adblocker(s) that cause this problem:**
- Ublock Origin
+
+Ublock Origin
 
 ----------------------
