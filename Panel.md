@@ -2,7 +2,7 @@
 ## Common problems and how to fix them.
 ----------------------
 _**PHP:**_
-Most of the time it is becouse your website still uses PHP 5.+ and not 7.+
+most of the time it is becouse your website still uses PHP 5.+ and not 7.+
 Try to update to PHP 7.+ if you can because PHP 5.+ is not good with a lot of data.
 If then don't fix:
 
