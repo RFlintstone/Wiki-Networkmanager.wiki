@@ -1,5 +1,7 @@
 ## Common problems and how to fix them.
 
+_**Could not load player group error**_
+
 [WARN]: [NetworkManagerBridge] Could not load stored player group, group does not exist
 [ERROR]: Could not pass event PlayerJoinEvent to NetworkManagerBridge v1.8.2
 Full error: https://pastebin.com/juj6RcKt
