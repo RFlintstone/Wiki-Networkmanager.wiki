@@ -14,3 +14,8 @@ Known adblocker(s) that cause this problem:
 Ublock Origin
 
 If this didn't fix the problem, please say what your error is (Press F12 and go to the tab Concole) in the #support channel of the discord server.
+
+
+_**I made a change to the database but it doesn't apply to the pannel**_
+
+If you installed an addon or edited / dropped a table in your database that's connected with Networkmanager then just wait a while. Most changes that you make take some time to detect.
