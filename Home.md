@@ -1,1 +1,1 @@
-Made by Daniel (DASK Network) and RFlintstone.
+Made by Daniel (DSG Network) and RFlintstone.
